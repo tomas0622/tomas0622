@@ -32,7 +32,7 @@
 | [**db-data-migrator**](https://github.com/tomas0622/db-data-migrator) | Motor de migración heterogénea (`PostgreSQL`, `SQL Server`, `SQLite`) con streaming *chunked* acotado en memoria y telemetría SSE. | `Python` · `FastAPI` |
 | [**mcp-server-webex-cc-docs**](https://github.com/tomas0622/mcp-server-webex-cc-docs) | Servidor MCP local de alta velocidad sobre `SQLite FTS5` para consulta de especificaciones OpenAPI desde agentes de IA. | `Python` · `FastMCP` |
 | **marketplace-inmobiliario** | Monorepo Full Stack (`pnpm`) con autenticación `JWT`, `TypeORM`, `Docker` y pipelines CI/CD en GitHub Actions. | `NestJS` · `Next.js` |
-| **finanzas-personales** | PWA *mobile-first* para control financiero personal desde el celular con validación `Zod` y pruebas en `Vitest`. | `Next.js 15` · `React 19` |
+| [**finanzas-personales**](https://github.com/tomas0622/finanzas-personales) | PWA *mobile-first* para control financiero personal desde el celular con validación `Zod` y pruebas en `Vitest`. | `Next.js 15` · `React 19` |
 | **Inteligencia de Precios** | Plataforma desacoplada sobre `GCP` (`Cloud Run`, `Pub/Sub`, `DLQ`) con agentes autónomos ejecutando en sandbox aislado. | `GCP` · `Python` · `NestJS` |
 
 ---
