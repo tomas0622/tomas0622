@@ -1,9 +1,9 @@
 <table>
   <tr>
     <td width="62%" valign="middle">
-      <img src="./assets/prompt.svg" alt="tomas0622@medellin" /><br/>
+      <a href="https://github.com/tomas0622"><img src="./assets/prompt.svg" alt="tomas0622@medellin" /></a><br/>
       <h1>Tomas Gómez</h1>
-      <img src="./assets/role.svg" alt="Analista Desarrollador Full Stack &amp; Cloud" />
+      <a href="https://github.com/tomas0622"><img src="./assets/role.svg" alt="Analista Desarrollador Full Stack &amp; Cloud" /></a>
       <p>
         Construyo sistemas escalables de principio a fin. Mi foco principal está en <strong>Backend, Arquitectura Cloud (AWS/GCP) y Datos</strong>, complementado con <strong>Frontend moderno</strong> e <strong>IA Agéntica / MCP</strong>.
       </p>
@@ -18,7 +18,7 @@
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
-      <img src="./assets/orbit.svg" width="300" alt="Ecosistema de Ingeniería" />
+      <a href="https://github.com/tomas0622"><img src="./assets/orbit.svg" width="300" alt="Ecosistema de Ingeniería" /></a>
     </td>
   </tr>
 </table>
@@ -44,13 +44,13 @@
 **Backend, Lenguajes &amp; Frontend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,django,java,spring,ts,nodejs,nestjs,react,nextjs,angular,tailwind&theme=dark" alt="Backend & Frontend" />
+  <a href="https://github.com/tomas0622"><img src="https://skillicons.dev/icons?i=python,fastapi,django,java,spring,ts,nodejs,nestjs,react,nextjs,angular,tailwind&theme=dark" alt="Backend &amp; Frontend" /></a>
 </p>
 
 **Cloud, Datos, Observabilidad &amp; DevOps**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,postgres,mysql,mongodb,grafana,prometheus,azure,githubactions,git,linux&theme=dark" alt="Cloud & DevOps" />
+  <a href="https://github.com/tomas0622"><img src="https://skillicons.dev/icons?i=aws,gcp,docker,postgres,mysql,mongodb,grafana,prometheus,azure,githubactions,git,linux&theme=dark" alt="Cloud &amp; DevOps" /></a>
 </p>
 
 </div>
@@ -60,6 +60,6 @@
 ### Actividad en GitHub
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=tomas0622&show_icons=true&count_private=true&hide_border=true&bg_color=151921&title_color=60a5fa&icon_color=f59e0b&text_color=e2e8f0" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tomas0622&layout=compact&hide_border=true&bg_color=151921&title_color=60a5fa&text_color=e2e8f0&langs_count=6" alt="Top Languages" />
+  <a href="https://github.com/tomas0622"><img height="175" src="https://github-readme-stats.vercel.app/api?username=tomas0622&show_icons=true&count_private=true&hide_border=true&bg_color=151921&title_color=60a5fa&icon_color=f59e0b&text_color=e2e8f0" alt="GitHub Stats" /></a>
+  <a href="https://github.com/tomas0622"><img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tomas0622&layout=compact&hide_border=true&bg_color=151921&title_color=60a5fa&text_color=e2e8f0&langs_count=6" alt="Top Languages" /></a>
 </div>
